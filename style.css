@@ -1,0 +1,275 @@
+/* Сбрасываем стандартные отступы браузера */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Настройки шрифта и фона */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa; /* Светло-серый фон */
+    color: #333; /* Темно-серый текст */
+    line-height: 1.6;
+}
+
+/* --- ВЕРХНЕЕ МЕНЮ --- */
+.navbar {
+    display: flex; /* Выстраиваем элементы в ряд */
+    justify-content: space-between; /* Логотип слева, меню справа */
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Легкая тень снизу */
+    position: fixed; /* Меню всегда приклеено к верху экрана */
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800; /* Жирный шрифт */
+    color: #1b4332; /* Темно-зеленый */
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Расстояние между ссылками */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 400;
+    transition: color 0.3s; /* Плавная смена цвета при наведении */
+}
+
+.nav-links a:hover {
+    color: #2d6a4f; /* Меняет цвет на зеленый при наведении мышки */
+}
+
+/* --- ГЛАВНЫЙ ЭКРАН --- */
+.hero {
+    height: 90vh; /* Высота на 90% экрана */
+    /* Затемнение поверх картинки, чтобы белый текст читался */
+    background: linear-gradient(rgba(27, 67, 50, 0.8), rgba(27, 67, 50, 0.8)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=1920&auto=format&fit=crop') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    margin-top: 70px; /* Отступ, чтобы меню не перекрывало текст */
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #e9ecef;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- КНОПКИ --- */
+.btn-primary {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #2d6a4f; /* Зеленая кнопка */
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px; /* Чуть скругленные углы (деловой стиль) */
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #1b4332; /* Темнеет при наведении */
+}
+
+/* --- БЛОК ПРЕИМУЩЕСТВ --- */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 5%;
+    background-color: #ffffff;
+}
+
+.feature-item {
+    text-align: center;
+    max-width: 300px;
+}
+
+.feature-item h3 {
+    color: #1b4332;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* --- СЕКЦИИ --- */
+.section {
+    padding: 80px 5%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #1b4332;
+    margin-bottom: 40px;
+    font-weight: 800;
+}
+
+/* --- МЕНЮ (СПИСОК) --- */
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between; /* Текст слева, цена справа */
+    align-items: center;
+    background: #ffffff;
+    padding: 20px 30px;
+    border-left: 4px solid #2d6a4f; /* Зеленая полоска слева */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.menu-item h4 {
+    font-size: 20px;
+    color: #333;
+}
+
+.menu-item p {
+    color: #666;
+    font-size: 14px;
+}
+
+.price {
+    font-weight: 800;
+    color: #1b4332;
+    font-size: 20px;
+}
+
+/* --- ФОРМА --- */
+.form-section {
+    background-color: #2d6a4f; /* Темно-зеленый фон */
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* Тень */
+    margin-bottom: 80px;
+    padding: 50px 20px; /* Чуть больше отступов для красоты */
+}
+
+/* Делаем заголовок и текст белыми */
+.form-section .section-title,
+.form-section p {
+    color: #ffffff !important; 
+}
+
+#booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#booking-form input {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    outline: none;
+}
+
+#booking-form input:focus {
+    border-color: #1b4332; /* Темно-зеленая рамка при клике */
+}
+
+/* Кнопку внутри формы делаем белой с зеленым текстом, чтобы она выделялась */
+#booking-form .btn-primary {
+    background-color: #ffffff;
+    color: #1b4332;
+}
+
+#booking-form .btn-primary:hover {
+    background-color: #e9ecef;
+}
+/* --- ПОДВАЛ --- */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #1b4332;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* --- АДАПТАЦИЯ ПОД ТЕЛЕФОНЫ (чтобы не сломалось на мобилке) --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    .hero {
+        margin-top: 100px; /* Меню на телефоне выше */
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    .features {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    .menu-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+/* --- БЛОК О НАС --- */
+.about-section {
+    background-color: #f0f4f1; /* Очень светлый зеленоватый фон */
+    border-radius: 8px;
+    padding: 50px 40px;
+    margin-bottom: 80px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-content p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.8;
+    text-align: justify;
+}
+/* Делаем текст в блоке бронирования белым */
+.form-section p {
+    color: #ffffff !important;
+}
+/* Принудительно делаем текст на кнопке в шапке белым */
+.navbar .btn-primary,
+.navbar .btn-primary:visited {
+    color: #ffffff !important;
+}

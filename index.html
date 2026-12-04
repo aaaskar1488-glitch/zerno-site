@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня Зерно — Деловой кофе</title>
+    <!-- Подключаем стили (наш файл) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем шрифты от Google (деловой стиль) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Верхняя панель (Меню) -->
+    <nav class="navbar">
+        <div class="logo">ЗЕРНО</div>
+        <div class="nav-links">
+            <a href="#menu">Меню</a>
+            <a href="#about">О нас</a>
+            <a href="#booking" class="btn-primary">Забронировать</a>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Кофе для тех, кто ценит время</h1>
+            <p>Спешелти-кофе, свежая выпечка и деловая атмосфера в центре города. Идеальное место для встреч и работы.</p>
+            <a href="#menu" class="btn-primary">Посмотреть меню</a>
+        </div>
+    </header>
+
+    <!-- Блок с преимуществами (деловой стиль) -->
+    <section class="features">
+        <div class="feature-item">
+            <h3>Скорость</h3>
+            <p>Готовим ваш заказ за 3 минуты. Ценим каждую минуту вашего времени.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Качество</h3>
+            <p>Только свежеобжаренные зерна от проверенных фермерских хозяйств.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Комфорт</h3>
+            <p>Тихая зона, быстрый Wi-Fi и розетки на каждом столе для работы.</p>
+        </div>
+    </section>
+    <!-- Блок О нас -->
+    <section id="about" class="section about-section">
+        <h2 class="section-title">О кофейне «Зерно»</h2>
+        <div class="about-content">
+            <p>Мы открылись в 2024 году с простой миссией — создать пространство, где деловой ритм города встречается с идеальным вкусом. Наша кофейня — это не просто точка на карте, а место для продуктивных встреч, тихой работы и коротких перерывов.</p>
+            <p>Мы сотрудничаем напрямую с фермерами и обжариваем зерна небольшими партиями каждую неделю. В «Зерне» вы всегда можете быть уверены в свежести напитка, скорости обслуживания и комфорте рабочего места.</p>
+        </div>
+    </section>
+    <!-- Меню -->
+    <section id="menu" class="section">
+        <h2 class="section-title">Наше Меню</h2>
+        <div class="menu-list">
+            <div class="menu-item">
+                <div>
+                    <h4>Эспрессо</h4>
+                    <p>Классика для бодрого начала дня</p>
+                </div>
+                <span class="price">150 ₽</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <h4>Флэт Уайт</h4>
+                    <p>Двойной эспрессо с мягким молоком</p>
+                </div>
+                <span class="price">220 ₽</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <h4>Фильтр-кофе</h4>
+                    <p>Альтернатива для ценителей чистого вкуса</p>
+                </div>
+                <span class="price">190 ₽</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <h4>Круассан с лососем</h4>
+                    <p>Идеальный деловой перекус</p>
+                </div>
+                <span class="price">350 ₽</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок бронирования -->
+    <section id="booking" class="section form-section">
+        <h2 class="section-title">Забронировать столик</h2>
+        <p style="text-align: center; margin-bottom: 20px; color: #666;">Оставьте номер, и мы перезвоним для подтверждения.</p>
+        
+        <form id="booking-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="Номер телефона" required>
+            <button type="submit" class="btn-primary">Отправить заявку</button>
+        </form>
+    </section>
+
+    <!-- Подвал (низ сайта) -->
+    <footer>
+        <p>&copy; 2026 Кофейня «Зерно». Деловой подход к кофе.</p>
+    </footer>
+
+    <!-- Подключаем скрипт (наш файл) -->
+    <script src="script.js"></script>
+</body>
+</html>
